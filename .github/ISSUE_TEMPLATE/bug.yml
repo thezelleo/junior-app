@@ -1,0 +1,18 @@
+name: Report a problem
+description: Something in Junior is not working
+body:
+  - type: markdown
+    attributes:
+      value: This page is public. Please leave out client names, private drawings and keys.
+  - type: input
+    id: version
+    attributes: { label: Junior version, description: The version you downloaded or last updated to }
+    validations: { required: true }
+  - type: dropdown
+    id: system
+    attributes: { label: Computer, options: [Windows, Mac] }
+    validations: { required: true }
+  - type: textarea
+    id: what
+    attributes: { label: "What happened, and what did you expect?" }
+    validations: { required: true }

@@ -1,0 +1,7 @@
+Speech to text in Junior is built from:
+
+- OpenWhispr (https://github.com/OpenWhispr/openwhispr, commit 2de8469), MIT, see OpenWhispr-MIT.txt.
+  Ported and adapted: the rolling dictation buffer, the speech gate, microphone capture and segment joining (src/speech).
+- Moonshine base by Useful Sensors, MIT, as converted by onnx-community/moonshine-base-ONNX
+  (revision b1e9b6aae3c3c7298f10c3798393fdf38e8fbbad), in web/public/speech/moonshine-base.
+- Transformers.js by Hugging Face, Apache-2.0, and ONNX Runtime Web by Microsoft, MIT (npm packages).
