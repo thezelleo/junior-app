@@ -10,7 +10,7 @@
   <a href="https://github.com/thezelleo/junior-app/releases/latest/download/Junior-mac.dmg"><b>Download for Mac</b></a>
 </p>
 
-<p align="center">Latest version: 0.1.2 · <a href="CHANGELOG.md">What has changed</a></p>
+<p align="center">Latest version: 0.1.3 · <a href="CHANGELOG.md">What has changed</a></p>
 
 ## What you can do
 
