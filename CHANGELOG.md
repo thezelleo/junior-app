@@ -1,5 +1,15 @@
 # What has changed in Junior
 
+## 0.1.2 · 2026-12-31
+
+- **New look:** one black bar holds your project, its pages and tools, and every page has more room.
+- **3D:** more lifelike light, materials and furniture, clearer while you turn the view, and a Sharp button for crisper edges.
+- **Walk:** go through the home full screen, with arrows on the screen or the keyboard.
+- **Project PDF:** the 3D model from every angle, drawings to scale, every room and all materials, on A3 pages. Find it under Files, Exports.
+- **Library:** over 900 pieces, finishes and textures.
+- **Tidier Plan:** the estimate, prices, schedules and validation are gone.
+- **Tour:** it makes a sample project to look at, and removes it at the end. The old demo account is gone.
+
 ## 0.1.1 · 2026-12-30
 
 - **Accounts:** sign up with email or Google, or sign in from the new opening screen.
